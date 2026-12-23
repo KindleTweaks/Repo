@@ -55,3 +55,24 @@ All packages are made by developers part of the KindleTweaks organisation, ensur
     - Original Source: [Github](https://github.com/crazy-electron/ranki)
     - Licenses: GPLv3
     - Supports: KindleHF, KindlePW2
+
+- **Sudoku E-Ink**: 100% offline native Mesquite Sudoku for Kindle E-Ink with 4 difficulty levels (including Extreme), auto-sized square board, pencil notes, undo, hints, and conflict detection.
+    - Command: `;kpm install sudoku-eink`
+    - Author: [Prof. Leomir Severo](https://github.com/ProfLeomir)
+    - Original Source: [Github](https://github.com/ProfLeomir/kindle-apps/tree/main/sudoku-eink)
+    - License: MIT
+    - Supports: KindleHF, KindlePW2
+
+- **Ponte Kindle**: KOReader plugin to sync ebooks, PDFs and notes wirelessly from any self-hosted HTTP sync folder directly inside KOReader.
+    - Command: `;kpm install ponte-kindle`
+    - Author: [Prof. Leomir Severo](https://github.com/ProfLeomir)
+    - Original Source: [Github](https://github.com/ProfLeomir/kindle-apps/tree/main/ponte-kindle)
+    - License: MIT
+    - Supports: KindleHF, KindlePW2
+
+- **Dynamic Screensaver**: KOReader user patch that automatically refreshes your sleep screensaver PNG from any HTTP URL on wake.
+    - Command: `;kpm install dynamic-screensaver`
+    - Author: [Prof. Leomir Severo](https://github.com/ProfLeomir)
+    - Original Source: [Github](https://github.com/ProfLeomir/kindle-apps/tree/main/dynamic-screensaver)
+    - License: MIT
+    - Supports: KindleHF, KindlePW2
